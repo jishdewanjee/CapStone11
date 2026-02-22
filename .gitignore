@@ -1,0 +1,14 @@
+# Python venv
+.venv/
+
+# Python cache
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+
+# CSVs (optional)
+*.csv
